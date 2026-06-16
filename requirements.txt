@@ -1,0 +1,33 @@
+# ============================================================
+# MARFL — Multi-Aggregation Robust Federated Learning
+# Dependencias para main_marfl.py y benchmark_marfl.py
+# Instalar con:  pip install -r requirements.txt
+#
+# NOTA: flex/ y flexclash/ son el framework FLEXible (AGPL-3.0),
+#       incluidos como módulos locales. NO se instalan con pip.
+# ============================================================
+
+# Deep learning
+torch>=1.9.0
+torchvision>=0.10.0
+
+# Operaciones tensoriales (agregadores robustos de flex/flexclash)
+tensorly>=0.4.0
+
+# Cómputo numérico, datos y estadística
+numpy>=1.19.0
+pandas>=1.1.0
+scipy>=1.6.0
+
+# Utilidades de Machine Learning (LabelEncoder, train_test_split)
+scikit-learn>=0.23.0
+
+# Barras de progreso del bucle de entrenamiento
+tqdm>=4.50.0
+
+# Gráficos (notebooks y networks_execution.py)
+matplotlib>=3.3.0
+
+# Requeridos internamente por FLEX
+cardinality
+sultan

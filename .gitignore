@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+.claude/
+
+# Datasets (se descargan automáticamente con torchvision)
+MNIST/
+FashionMNIST/
+cifar-10-batches-py/
+*.tar.gz
+*.data
+
+# Resultados / artefactos de ejecución
+benchmark_results.csv
+*.ckpt
+*.pt
+*.pth
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
